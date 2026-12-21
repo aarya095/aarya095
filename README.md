@@ -17,12 +17,16 @@ understanding how the pieces behind it actually work. </p>
 
 <h2>A little about me</h2>
 <p>
-I'm primarily interested in backend development with Python. I enjoy building APIs, working with databases, and figuring out how
+I'm primarily interested in  technology, backend development, and software engineering. I enjoy building APIs, working with databases, and figuring out how
 different parts of a system fit together.  
 </p>
 <p>
-I learn mostly by building rather than just following tutorials. A project usually starts simple, then becomes an excuse to learn
-something I didn't understand before.
+I learn best by building. Working on projects has pushed me beyond simply making things work and encouraged me 
+to think about code structure, maintainability, testing, and how systems can be improved.
+</p>
+
+<p>
+Beyond software development, I'm curious about how technology can be applied to solve real-world problems. I'm interested in exploring the intersection of technology, business, and everyday challenges, and I'm open to learning, building, experimenting, and collaborating on ideas that create practical value.
 </p>
 
 <h2>What I'm working with</h2>
