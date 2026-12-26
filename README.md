@@ -16,17 +16,21 @@ understanding how the pieces behind it actually work. </p>
 </p>
 
 <h2>A little about me</h2>
+
 <p>
-I'm primarily interested in  technology, backend development, and software engineering. I enjoy building APIs, working with databases, and figuring out how
-different parts of a system fit together.  
-</p>
-<p>
-I learn best by building. Working on projects has pushed me beyond simply making things work and encouraged me 
-to think about code structure, maintainability, testing, and how systems can be improved.
+I'm curious about how the world works, how people solve everyday problems, and how ideas can be turned into something useful. I enjoy exploring unfamiliar things, asking questions, understanding problems, and finding ways to make things better.
 </p>
 
 <p>
-Beyond software development, I'm curious about how technology can be applied to solve real-world problems. I'm interested in exploring the intersection of technology, business, and everyday challenges, and I'm open to learning, building, experimenting, and collaborating on ideas that create practical value.
+I believe in learning by doing. Whether it's building something from scratch, experimenting with an idea, exploring a new technology, or understanding how something works, I enjoy the process of figuring things out and learning along the way.
+</p>
+
+<p>
+Technology is one of the tools I use to explore ideas and solve problems. My interests include software development, backend systems, databases, automation, and understanding how different pieces of technology come together. I'm equally interested in looking beyond technology and understanding the people, businesses, and real-world challenges that surround us.
+</p>
+
+<p>
+I'm here to keep learning, creating, experimenting, sharing what I discover, and contributing wherever I can. Always open to interesting ideas, meaningful problems, and opportunities to collaborate.
 </p>
 
 <h2>What I'm working with</h2>
