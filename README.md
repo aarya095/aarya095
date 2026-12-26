@@ -1,7 +1,5 @@
 <h1 align="center">👋 Hello! I'm Aarya!</h1>
 
-<p align="center"> Curious mind. Problem solver. Learning, experimenting, building and exploring ideas. </p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/aarya-sarfare/">
     <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" height=25>
