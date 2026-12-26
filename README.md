@@ -1,7 +1,6 @@
 <h1 align="center">👋 Hello! I'm Aarya!</h1>
 
-<p align="center"> IT Engineering student interested in building software and
-understanding how the pieces behind it actually work. </p>
+<p align="center"> Curious mind. Problem solver. Learning, experimenting, building and exploring ideas. </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aarya-sarfare/">
